@@ -1,0 +1,35 @@
+# Compiled output & build artifacts
+target/
+target-ide/
+target-cli/
+*.jar
+*.war
+*.class
+
+# Node & Husky
+node_modules/
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDEs & OS
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+
+# Additional build/env guards
+build/
+.gradle/
+.bsp/
+.sbt/
+!.env.example
